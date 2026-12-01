@@ -1,5 +1,6 @@
 project:
   type: website
+  output-dir: _site
   render:
     - index.qmd
   resources:
@@ -7,6 +8,7 @@ project:
     - "!draft/**"
 
 website:
+  site-url: "https://stream.methods-research.org"
   search: false
 
 format:

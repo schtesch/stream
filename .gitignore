@@ -34,3 +34,5 @@ Thumbs.db
 !/assets/team/Malena.png
 !/assets/team/Matthias.png
 !/assets/team/Stefan.png
+
+**/*.quarto_ipynb
