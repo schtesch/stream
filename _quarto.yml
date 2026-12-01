@@ -1,0 +1,17 @@
+project:
+  type: website
+  render:
+    - index.qmd
+  resources:
+    - assets/**
+    - "!draft/**"
+
+website:
+  search: false
+
+format:
+  html:
+    minimal: true
+    theme: none
+    template: template.html
+    anchor-sections: false

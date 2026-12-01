@@ -1,0 +1,133 @@
+```{=html}
+  <svg width="0" height="0" aria-hidden="true" style="position: absolute">
+    <defs>
+      <filter id="logo-sharpen" color-interpolation-filters="sRGB">
+        <feConvolveMatrix order="3" kernelMatrix="0 -.18 0 -.18 1.72 -.18 0 -.18 0" preserveAlpha="true"/>
+      </filter>
+    </defs>
+  </svg>
+  <header class="quarto-title-block">
+    <nav class="wrap" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#steps">Key steps</a>
+      <a href="#team">Team</a>
+      <a href="#references">References</a>
+    </nav>
+    <div class="hero">
+      <div class="wrap hero-brand">
+        <img class="hero-logo" src="assets/stream-logo.png" alt="STREAM" width="3713" height="978">
+      </div>
+      <div class="hero-intro">
+        <div class="wrap">
+          <h1 class="subtitle">Strategies to Develop Research Methods Guidance</h1>
+          <p class="hero-tagline">A research project developing a framework for creating trustworthy, user-friendly methods guidance in health research.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="about">
+      <h2>About</h2>
+      <h3>What is STREAM?</h3>
+      <p>STREAM is a research project that will develop a framework for anyone who wants to develop methods guidance for health research. Methods guidance helps researchers understand and apply methods, choose between them, report them, and assess methods that have been applied or are planned for use.</p>
+      <h3>Who could use STREAM?</h3>
+      <p>A methods expert could use STREAM to turn their expertise into practical guidance on when and how to apply a method. A PhD student could use it to define the scope of a guide and identify what evidence to review as part of their doctoral project. A research team could use it to plan the work together and agree on what to recommend.</p>
+      <h3>Why do we need STREAM?</h3>
+      <p>Methodological limitations can lead to biased findings, research waste, and ethical concerns. Health researchers rely on methods guidance, yet recommendations on how to develop it are scattered. STREAM will bring those recommendations together in a single framework.</p>
+      <h3>How are we developing STREAM?</h3>
+      <p>STREAM follows a <a href="https://doi.org/10.1016/j.jclinepi.2026.112184">published protocol</a>. A <a href="https://doi.org/10.1016/j.jclinepi.2026.112483">literature review</a> of suggested and applied strategies for developing methods guidance, the <a href="https://methods-research.org/">TYPE-ME typology</a>, and an ongoing interview study with methods guidance users will inform the work of a panel.</p>
+      <p>The panel will bring together people from different countries and backgrounds who develop, use, or otherwise engage with methods guidance. The panel will develop the guidance. We will test it with teams developing methods guidance for real projects and use their feedback to refine it. The figure below shows how these activities fit together. We plan to keep STREAM up to date as living guidance.</p>
+      <figure class="process">
+        <img src="assets/stream-process-v7.png" alt="The literature review, TYPE-ME typology, and interview study inform the panel. The panel develops STREAM guidance, which is tested in real projects and refined using the results." width="2172" height="724" loading="lazy" decoding="async">
+      </figure>
+    </section>
+    <section id="steps">
+      <h2>Key steps to develop methods guidance</h2>
+      <p>What should you consider when developing methods guidance? While we develop STREAM, here is an early look at five steps we are exploring. The steps may evolve as the framework takes shape. In the meantime, use the questions below to start planning your own guidance or reflect on a project already underway.</p>
+      <ol class="steps">
+        <li><div><h3>Planning the guidance</h3>What should I consider before developing the guidance?</div><p>Clarify the need, type, and intended users of the guidance. Identify the resources and processes needed to set up the project.</p></li>
+        <li><div><h3>Developing the content</h3>How do I turn evidence and input into guidance?</div><p>Draw on methods research and interest-holder input to draft the guidance and agree on what to include.</p></li>
+        <li><div><h3>Presenting the guidance</h3>How should I present the guidance?</div><p>Present and publish the guidance in a clear, user-centred format that makes it easy to act on.</p></li>
+        <li><div><h3>Disseminating and implementing the guidance</h3>How should I share and support the use of the guidance?</div><p>Share the guidance and support its implementation to promote use in practice.</p></li>
+        <li><div><h3>Assessing use and updating the guidance</h3>How and when should I evaluate and update the guidance?</div><p>Once the guidance has been used in practice for a sufficient period, assess its effectiveness and consider whether it needs updating.</p></li>
+      </ol>
+    </section>
+    <section id="team">
+      <h2>Team</h2>
+      <div class="groups">
+        <div>
+          <h3>Core team</h3>
+          <ul class="team-members" role="list">
+            <li>
+              <img src="assets/team/Stefan.png" alt="" width="1122" height="1402" loading="lazy" decoding="async">
+              <span>Stefan<br> Schandelmaier</span>
+            </li>
+            <li>
+              <img src="assets/team/Malena.png" alt="" width="1122" height="1402" loading="lazy" decoding="async">
+              <span>Malena<br> Chiaborelli</span>
+            </li>
+            <li>
+              <img src="assets/team/Julian.png" alt="" width="1122" height="1402" loading="lazy" decoding="async">
+              <span>Julian<br> Hirt</span>
+            </li>
+            <li>
+              <img src="assets/team/Matthias.png" alt="" width="1122" height="1402" loading="lazy" decoding="async">
+              <span>Matthias<br> Briel</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3>Steering committee</h3>
+          <ul class="team-members" role="list">
+            <li>
+              <img src="assets/team/Anne-Laure.png" alt="" width="1122" height="1402" loading="lazy" decoding="async">
+              <span>Anne-Laure<br> Boulesteix</span>
+            </li>
+            <li>
+              <img src="assets/team/Gordon.png" alt="" width="1122" height="1402" loading="lazy" decoding="async">
+              <span>Gordon<br> Guyatt</span>
+            </li>
+            <li>
+              <img src="assets/team/David.png" alt="" width="1122" height="1402" loading="lazy" decoding="async">
+              <span>David<br> Moher</span>
+            </li>
+            <li>
+              <img src="assets/team/Frances.png" alt="" width="1122" height="1402" loading="lazy" decoding="async">
+              <span>Frances<br> Shiely</span>
+            </li>
+            <li>
+              <img src="assets/team/Frank.png" alt="" width="1122" height="1402" loading="lazy" decoding="async">
+              <span>Frank<br> Bretz</span>
+            </li>
+            <li>
+              <img src="assets/team/Derek.png" alt="" width="1122" height="1402" loading="lazy" decoding="async">
+              <span>Derek<br> Stewart</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="references">
+      <h2>References</h2>
+      <ol class="references">
+        <li>Chiaborelli M, et al. <a href="https://doi.org/10.1016/j.jclinepi.2026.112184">STrategies for developing REseArch Methods guidance (STREAM): Protocol</a>. <cite>Journal of Clinical Epidemiology</cite>. 2026, 193, 112184.</li>
+        <li>Chiaborelli M, et al. <a href="https://doi.org/10.1016/j.jclinepi.2026.112483">Developing methods guidance for health researchers: literature review of proposed and applied strategies</a>. <cite>Journal of Clinical Epidemiology</cite>. 2026, 199, 112483.</li>
+      </ol>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-grid">
+      <div>
+        <h3>Funding</h3>
+        <p>STREAM is funded by the Swiss National Science Foundation (SNSF) through the Ambizione programme. <a href="https://data.snf.ch/grants/grant/223702">View grant 223702</a>.</p>
+      </div>
+      <div>
+        <h3>Related projects</h3>
+        <ul>
+          <li><a href="https://methods-research.org/">TYPE-ME — Typology of Methods Research</a></li>
+          <li><a href="https://lights.science/">LIGHTS — Library of Guidance for Health Scientists</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+```
