@@ -14,7 +14,7 @@ quarto render
 
 Edit `index.qmd` for the page content, `template.html` for the layout and
 styles, and `assets/` for images. Quarto writes the generated website to
-`_site/`; Git ignores this output.
+`docs/`; Git ignores this output.
 
 ## Work together
 
@@ -35,13 +35,32 @@ Actions tab, selecting `main`.
 New images currently need an entry in `.gitignore`'s asset allowlist. Check
 `git status` to make sure your images are included in the change.
 
-## Publishing settings
+## Publishing
 
-In **Settings → Pages**, use **GitHub Actions** as the publishing source and
-keep the custom domain `stream.methods-research.org`. The workflow in
-`.github/workflows/site.yml` publishes `_site/`.
+GitHub builds and publishes the site. Every push to `main` runs
+`.github/workflows/site.yml`, which renders the site into `docs/` and hands it
+to GitHub Pages. If a build fails, the previous version stays online. Do not
+commit `docs/` or run `quarto publish gh-pages`.
 
-GitHub's Pages settings control the custom domain for this workflow.
-`docs/CNAME` is left from the previous branch-based setup and does not
-control Actions deployments. Do not commit generated HTML or run
-`quarto publish gh-pages` for this repository.
+In **Settings → Pages**:
+
+| Setting | Value |
+| --- | --- |
+| Source | **GitHub Actions** |
+| Custom domain | `stream.methods-research.org` |
+| Enforce HTTPS | ticked |
+
+GitHub keeps the custom domain in these settings. The `CNAME` file only
+records the hostname.
+
+Cloudflare holds one DNS record for the site: `CNAME` `stream` →
+`schtesch.github.io`, set to **DNS only** (grey cloud) so that GitHub can issue
+and renew the HTTPS certificate.
+
+## Link check
+
+`.github/workflows/external-links.yml` builds the site and checks every link
+on it each Monday. To check after changing links, open the **Actions** tab,
+choose **External links** and click **Run workflow**. GitHub pauses scheduled
+checks after 60 days without a push; the same page then offers
+**Enable workflow**.

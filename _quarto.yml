@@ -1,9 +1,11 @@
 project:
   type: website
-  output-dir: _site
+  output-dir: docs
   render:
     - index.qmd
   resources:
+    - CNAME
+    - robots.txt
     - assets/**
     - "!draft/**"
 
